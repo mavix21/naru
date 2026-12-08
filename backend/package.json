@@ -20,14 +20,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@convex-dev/agent": "0.7.3",
-    "ai": "7.0.116",
-    "convex": "1.46.0"
+    "@convex-dev/agent": "0.7.11",
+    "ai": "7.0.186",
+    "convex": "1.51.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "convex-test": "^0.0.60",
+    "convex-test": "^0.0.75",
     "typescript": "^6.0.2",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
